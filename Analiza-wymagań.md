@@ -1,0 +1,2 @@
+Analiza wymagań – uzgodnienie wymagań klienta i ich analiza. Celem jest określenie zakresu prac, oszacowanie czasochłonności, kosztów i czasu wykonania.
+[link](https://github.com/Imprint111/Moje_projekty/blob/main/MrBuggy%203/01_Analiza_specyfikacji/Projekt%20koncowy%20ZDTESTpol90%20-%20Nie%C5%9Bcis%C5%82o%C5%9Bci.csv)
