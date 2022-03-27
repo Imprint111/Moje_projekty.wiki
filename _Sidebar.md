@@ -1,1 +1,1 @@
-![https://github.com/Imprint111/Moje_projekty/blob/main/MrBuggy%203/05_Testy_exploracyjne/raport.jpg](Zdjęcie)
+![Zdjęcie](https://github.com/Imprint111/Moje_projekty/blob/main/MrBuggy%203/05_Testy_exploracyjne/raport.jpg)
